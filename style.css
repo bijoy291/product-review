@@ -1,0 +1,61 @@
+body{
+  background-color: beige;
+}
+.content{
+  display: flex;
+  justify-content: center;
+  margin-top: 39px;
+}
+
+.content img{
+  width: 400px;
+  height: 550px;
+  border-radius: 10px 0 0 10px;
+}
+
+#paragraph{
+  width: 400px;
+  height: 550px;
+  background-color: white;
+  position: sticky;
+  justify-content: center;
+ padding-left: 3%;
+ border-radius:  0 10px 10px 0;
+}
+.h1{
+  font-size: 40px;
+  font-family: sans-serif;
+}
+#p1{
+  font-family: sans-serif;
+  color: rgb(107, 107, 107);
+  margin-top: 30px;
+}
+#p2{
+  color: rgb(121, 119, 119);
+  font-size: 20px;
+}
+.price{
+  display: flex;
+  gap:60px;
+  align-items: center;
+}
+.price h1{
+  color: #006241;
+  font-family: sans-serif;
+}
+.price p{
+  text-decoration: line-through;
+  font-size: 18px;
+}
+
+button{
+  color: white;
+  font-size: 3vh;
+  width: 180px;
+  height: 35px;
+  background-color: #006241;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
